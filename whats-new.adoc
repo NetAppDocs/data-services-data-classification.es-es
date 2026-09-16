@@ -18,6 +18,20 @@ Conozca las novedades en NetApp Data Classification.
 
 
 
+[[16-september-2026]]
+== 16 de septiembre de 2026
+
+*Versión 1.57*
+
+
+
+[[general-improvements]]
+=== Mejoras generales
+
+Esta versión de Data Classification incluye mejoras de seguridad y mejoras en el rendimiento.
+
+
+
 [[10-august-2026]]
 == 10 de agosto de 2026
 
