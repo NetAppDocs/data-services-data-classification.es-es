@@ -48,6 +48,10 @@ Antes de utilizar el archivo OVA para instalar Data Classification, debes tener:
 
 | `DataClassification-<version>-XL.ova` | Gran carga de trabajo de producción: 32 CPU, 128 GB RAM, 1 TB disco | 500 millones de archivos 
 |===
++
+
+NOTE: El archivo OVA es una imagen base y no está vinculado a una versión específica de Data Classification. Hay varias versiones de OVA disponibles en el Support Site de NetApp, y cualquiera de ellas puede usarse para desplegar el dispositivo. Instala la versión de Data Classification que quieras sobre el OVA en el <<Instala clasificación de datos,siguiente sección>>. No necesitas una versión de OVA que coincida con tu versión de Data Classification.
+
 . Abre el cliente vSphere. Haz clic con el botón derecho en el clúster o host de destino y selecciona *Implementar plantilla OVF* > *Crear VM a partir de OVA*.
 . Sube el archivo OVA que descargaste en el primer paso.
 . Especifica el *nombre de la máquina virtual* y el centro de datos, host o clúster y almacén de datos de destino.
@@ -78,12 +82,14 @@ NOTE: La contraseña se utiliza para el acceso a raíz, el acceso SSH y la admin
 [[install-data-classification]]
 == Instala clasificación de datos
 
+
+NOTE: La versión del instalador que descargues determina la versión de Data Classification que se ejecutará en el dispositivo. A diferencia del archivo OVA, la versión del instalador sí importa. Descarga el instalador de la versión de Data Classification que quieras usar.
+
 . Descarga el software de clasificación de datos desde la link:https://mysupport.netapp.com/site/products/all/details/cloud-data-sense/downloads-tab/["Sitio de soporte de NetApp"^].
 +
-Selecciona el archivo llamado *DATASENSE-INSTALLER-<version>.tar.gz*.
+Selecciona el archivo llamado *DATASENSE-INSTALLER-<version>.tar.gz* y comprueba que has seleccionado la versión correcta. Consulta la versión más reciente en link:whats-new.html["las notas de la versión"].
 
-. Descomprime el archivo del instalador en el host de la máquina virtual ejecutando  `tar -xzf DATASENSE-INSTALLER-<version>.tar.gz`.
-. Descomprime el archivo del instalador en el equipo host.
+. Descomprime el archivo del instalador en el equipo host: `tar -xzf DATASENSE-INSTALLER-<version>.tar.gz`.
 . En la consola, seleccione *Gobernanza > Clasificación*.
 . Selecciona *Desplegar clasificación*.
 +
